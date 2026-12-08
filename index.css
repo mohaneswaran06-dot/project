@@ -1,0 +1,263 @@
+body{
+    background-color: #13072e;
+    color: rgb(228, 223, 223);
+    /* display: flex; 
+    flex-direction: row; */
+}
+.box{
+margin: 15px;
+font-size: 18px;
+padding: 10px;
+top: 10px;
+}
+.name{
+margin: 100px;
+font-size: 18px;
+}
+.order{
+margin: 50px;
+font-size: 18px;
+}
+.note{
+margin: 120px;
+font-size: 18px;
+}
+button{
+    margin: 5px auto auto 900px;
+    margin-top: -30px;
+    padding: 5px;
+    border: none;
+    border-radius: 20px;
+    font-size: 15px;
+}
+button:hover{
+    background-color: black;
+    color: white;
+}
+.place{
+    margin-top: 80px;
+    width: 100px;
+    height: 20px;
+    border:none;
+    border-radius: 10px;
+    margin: 2px auto auto 230px;
+    margin-top:px;
+    
+}
+.second{
+    margin: 0px auto auto 190px;
+    padding: 10px;
+}
+.para{
+    margin: 0px auto auto 190px;
+    position: relative;
+    padding: 10px;
+    /* font-size: 25px; */
+}
+.output{
+    width: 110px;
+    height: 30px;
+    border:none;
+    border-radius: 10px;
+    margin: 2px auto auto 290px;
+    
+}
+.secondary{
+    padding: 40px;
+    /* position: sticky;
+    top: 0;
+    background-color: white;
+    color:skyblue;
+    border: none;
+    border-radius: 40px; */
+}
+.close{
+    margin: 10px;
+    width: 110px;
+    height: 30px;
+    border:none;
+    border-radius: 10px;
+}
+.third{
+    margin: 10px auto auto 160px;
+    width: 70px;
+    height: 30px;
+    border:none;
+    border-radius: 20px;
+    background-color:rgb(15, 0, 15);
+    margin-top: 40px;
+}
+.fourth{
+    /* margin-top: -10px; */
+    width: 280px;
+    border: none;
+    height: 550px;
+    border-radius: 20px;
+    background-color: rgb(101, 101, 210);
+    margin-top: 40px;
+}
+.secondbox{
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    color: black;
+    margin-top: -35px;
+}
+.box{
+    width: 280px;
+    height: 540px;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(101, 101, 210);
+    margin-top: 40px;
+}
+.box3{
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+    color: black;
+}
+
+/* .run{
+    font-size:17px;
+    width: 80px;
+    height: 20px;
+    border:none;
+    border-radius: 10px;
+    margin: 30px auto auto 900px;
+    margin-top: -40px;
+    padding: 10px;
+    color: black;
+     
+} */
+.about{
+    margin: 10px;
+    border: none;
+    border-radius: 20px;
+    width: 55px;
+    height: 20px;
+    padding: 5px;
+    font-size: 20px;
+    background-color: #02010c;
+}
+.left{
+    margin: -5px;
+    padding-left: 100px;
+    font-size: 30px;
+    margin-top: -20px;
+}
+.right{
+    margin: 40px auto auto 900px;
+    margin-top: 2px;
+    padding-left: 160px;
+    font-size: 30px;
+}
+.run1{
+    margin: 10px auto auto 470px;
+     /* padding: 10px; */
+}
+.run2{
+    margin: 10px auto auto 490px;
+    border: none;
+    border-radius: 20px;
+    margin-top: -50px;
+}
+.manage{
+    margin: 10px auto auto 430px;
+}
+.logo1{
+    /* margin: 0px auto auto -60px; */
+    margin: -15px;
+    border: none;
+    border-radius:20px;
+}
+.real{
+    color:red;
+    position: sticky;
+}
+.comp{
+    position: absolute;
+    top: 210px;
+    border: none;
+    border-radius: 10px;
+    margin: 10px auto auto 700px;
+    margin-top: -70px;
+}
+.firstbox1{
+    width: 280px;
+    height: 540px;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(101, 101, 210);
+    margin-top: 40px;
+}
+.firstbox{
+    display: flex;
+    flex-direction: column;
+     margin: 20px;
+     color: black;
+}
+.page2{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+.firstbox3{
+    width: 210px;
+    height: 270px;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(101, 101, 210);
+}
+.box4{
+    display: flex;
+    flex-direction: column;
+    margin: 30px;
+    color: black;
+}
+.secondbox3{
+    width: 210px;
+    height: 270px;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(101, 101, 210);
+}
+.second3{
+    display: flex;
+    flex-direction: column;
+    margin: 30px;
+    color: black;
+}
+.thirdbox3{ 
+    width: 210px;
+    height: 280px;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(101, 101, 210);
+}
+.third3{
+    display: flex;
+    flex-direction: column;
+    margin: 30px;
+    color: black;
+}
+.page3{ 
+    display: flex;
+    /* flex-direction:; */
+    justify-content:space-evenly ;
+}
+.tool{
+    margin: 10px auto auto 330px;
+    margin-top: 10px;
+    padding-left: 80px;
+}
+.text{
+    margin: 30px;
+}
+.num{
+    font-size: 100px;
+    margin: 4px auto auto 420px;
+    margin-top: 120px;
+    color: #5429bb;
+    padding-left: 80px;
+}
